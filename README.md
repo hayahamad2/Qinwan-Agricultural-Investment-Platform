@@ -6,11 +6,11 @@
 
 ## Overview
 
-Qinwan is a web-based platform that connects individual investors with date palm farm owners across Saudi Arabia.
+Qinwan is a web-based agricultural investment platform designed to bridge the gap between individual investors and date palm farm owners across Saudi Arabia, making agricultural investment more accessible without requiring land ownership or substantial capital.
 
-It enables investors to lease selected areas of farmland for a specified duration and choose how to benefit from their harvest: receiving dates, selling the harvest, or donating it.
+The platform enables investors to discover verified farms, lease specific land areas, monitor their investments through periodic farm updates, and choose flexible harvest outcomes: receiving dates, selling the harvest, or donating it to charity.
 
-The platform supports three user roles: investors, farmers, and administrators, with dedicated dashboards and database-driven functionality.
+By connecting investors and farmers through a transparent and accessible digital ecosystem, Qinwan aims to support local agriculture, empower farm owners, and contribute to the sustainable development of Saudi Arabia's date palm sector in alignment with Vision 2030.
 
 ## Live Demo
 
