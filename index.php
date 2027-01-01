@@ -42,7 +42,7 @@ $dashboardLabel = match($role) {
 <!-- شريط التنقل -->
 <nav>
   <div class="nav-logo" onclick="window.location.href='index.php'">
-    <img class="logo-img" src="images/logo.png" alt="قِنوان"
+    <img class="logo-img" src="images/Logo.png" alt="قِنوان"
          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
     <div class="logo-fallback" style="display:none">ق</div>
     <div>
@@ -73,7 +73,7 @@ $dashboardLabel = match($role) {
   <div class="hero-overlay"></div>
   <div class="hero-content">
     <div class="hero-logo-wrap">
-      <img src="images/logo.png" alt="قِنوان"
+      <img src="images/Logo.png" alt="قِنوان"
            onerror="this.style.display='none';" />
     </div>
     <h1 class="hero-title">استثمر في مزارع النخيل<br>بثقة وشفافية</h1>
@@ -189,7 +189,7 @@ $dashboardLabel = match($role) {
   <div class="footer-container">
     <div class="footer-column">
       <div class="footer-logo">
-        <img src="images\logo.png" alt="قِنوان" style="height:44px;width:auto;border-radius:4px;"
+        <img src="images/Logo.png" alt="قِنوان" style="height:44px;width:auto;border-radius:4px;"
              onerror="this.style.display='none';">
         <h3>قِنوان</h3>
       </div>
