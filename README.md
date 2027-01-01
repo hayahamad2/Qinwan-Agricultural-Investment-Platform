@@ -1,78 +1,73 @@
-# 🌴 قِنوان | Qinwan
+# Qinwan | قِنوان
 
-<div align="center">
+![Qinwan UI Showcase](qinwan-ui-showcase.png)
 
-**منصة الاستثمار الزراعي الرقمية الأولى في المملكة العربية السعودية**
-**Saudi Arabia's First Digital Agricultural Investment Platform**
+**A full-stack digital platform for fractional date palm farm investment in Saudi Arabia.**
 
-</div>
+## Overview
 
----
+Qinwan is a web-based platform that connects individual investors with date palm farm owners across Saudi Arabia.
 
-### نبذه
+It enables investors to lease selected areas of farmland for a specified duration and choose how to benefit from their harvest: receiving dates, selling the harvest, or donating it.
 
-**قِنوان** هي منصة رقمية تربط المستثمرين الأفراد بمزارعي النخيل في المملكة العربية السعودية، وتتيح الاستثمار الجزئي (Fractional Investment) في مزارع نخيل محددة دون الحاجة لامتلاك أرض أو رأس مال كبير.
+The platform supports three user roles: investors, farmers, and administrators, with dedicated dashboards and database-driven functionality.
 
-يستطيع المستثمر تصفح المزارع عبر خريطة تفاعلية أو قائمة، واختيار المساحة التي يرغب باستثمار فيها، وتحديد مدة الاستثمار، واختيار طريقة الاستفادة من الحصاد (استلام التمور، بيع المحصول، أو التبرع به). بالمقابل، يستطيع المزارع عرض أرضه للاستثمار، استقبال طلبات المستثمرين والموافقة عليها، ومشاركة تحديثات دورية عن حالة المزرعة عبر صور ونصوص.
+## Live Demo
 
-المنصة تشمل ثلاثة أنواع مستخدمين: **مستثمر**، **مزارع**، و**مسؤول (Admin)** يتولى مراجعة واعتماد المزارع والمستخدمين ومراقبة المعاملات.
+[Visit Qinwan Website](https://qinwan.infinityfreeapp.com/index.php)
 
+## Key Features
 
+### Investor
+- Browse and filter farms through an interactive map or list.
+- Select investment area, duration, and harvest preference.
+- Save favorite farms, submit requests, and track investments.
 
-**Qinwan** is a web-based platform that bridges the gap between individual investors and date palm farm owners across Saudi Arabia, enabling **fractional agricultural investment** in specific plots of land without requiring investors to own farmland or have large capital.
+### Farmer
+- List and manage farms.
+- Review and respond to investment requests.
+- Share farm updates and harvest information.
 
-Investors can browse farms through an interactive map or list view, select the exact land area they wish to lease, choose their investment duration, and decide how they want to benefit from the harvest — receiving the dates, selling them for profit, or donating them to charity. Farmers, in turn, can list their farms for investment, review and respond to investor requests, and share periodic updates (text and photos) with their investors.
+### Admin
+- Manage users, farmer verification, and farm approvals.
+- Monitor transactions, complaints, and platform activity.
 
-The platform supports three user roles: **Investor**, **Farmer**, and **Admin** (who reviews and approves farms and users, and monitors platform activity).
+## Technologies Used
 
----
+| Layer | Technologies |
+|-------|--------------|
+| Frontend | HTML, CSS, JavaScript |
+| Backend | PHP, PDO |
+| Database | MySQL |
+| Maps | Leaflet.js, OpenStreetMap |
+| Notifications | Twilio API (WhatsApp/SMS integration; delivery not fully validated) |
 
-## ابرز المميزات
-| العربي | English |
-|---|---|
-| تصفح المزارع عبر خريطة أو قائمة | Browse farms via interactive map or list |
-| فلترة حسب المنطقة، المساحة، ونوع النخيل | Filter by region, farm size, and palm type |
-| سلة استثمار وإرسال طلبات متعددة دفعة واحدة | Investment cart & bulk request submission |
-| تتبع الاستثمارات عبر لوحة تحكم شخصية | Personal investment dashboard & tracking |
-| تحديثات دورية من المزارع (نص + صور) | Periodic farm updates (text + photos) |
-| إشعارات واتساب/SMS | WhatsApp / SMS notifications |
-| تقييمات ومراجعات المستثمرين | Investor ratings & reviews |
-| لوحة إدارة كاملة (مستخدمين، مزارع، معاملات، شكاوى) | Full admin panel (users, farms, transactions, complaints) |
+## Testing & Evaluation
 
----
+- **Acceptance Testing:** 33 out of 35 user stories fully passed, with two partially passed due to external notification provider limitations.
+- **Integration Testing:** All three integration levels passed.
+- **Usability Testing:** Conducted with 10 participants (5 investors and 5 farmers).
+- **Overall Satisfaction:** 4.8/5 for both user groups.
+- **Recommendation Rate:** 100% of participants.
 
-## 🛠 التقنيات المستخدمة | Tech Stack
+## Project Achievement
 
-- **Backend:** PHP + PDO
-- **Database:** MySQL / MariaDB
-- **Frontend:** HTML, CSS, JavaScript
-- **Notifications:** Twilio API (WhatsApp/SMS)
-- **Maps:** Leaflet.js + OpenStreetMap
+Qinwan was selected among the winning projects in the **7th Academic Projects Competition**, organized by **Hackathonat**.
 
----
+## Project Information
 
-رابط زيارة الموقع
-https://qinwan.infinityfreeapp.com/index.php
+- **University:** King Saud University
+- **Department:** Information Technology
+- **Course:** IT320
+- **Project Type:** Full-Stack Web Application
+- **Supervisor:** Ghaida Alfayez
 
----
+## Team Members
 
-## 👥 فريق العمل | The Team
-
-<div align="center">
-
-| الاسم | Name |
-|---|---|
-| نورة اللقيلي | Noora Aluqaili |
-| جنى العثمان | Jana Alothman |
-| هيا الهاجري | Haya Alhajri |
-| نورة التويم | Noura Altuwiam |
-
-</div>
-
-**إشراف | Supervised by:** أ. غيداء الفايز | I. Ghaida Alfayez
-
-**الجامعة | University:** جامعة الملك سعود — كلية علوم الحاسب والمعلومات
-King Saud University — College of Computer and Information Sciences
+- Noora Aluqaili
+- Jana Alothman
+- Haya Alhajri
+- Noura Altuwiam
 
 ---
 
