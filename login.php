@@ -103,7 +103,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
       <div class="auth-logo">
         <a href="index.php">
-          <img class="auth-logo-img" src="images\logo.png" alt="قِنوان"
+          <img class="auth-logo-img" src="images/Logo.png" alt="قِنوان"
                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
           <div class="auth-logo-fallback" style="display:none">ق</div>
         </a>
