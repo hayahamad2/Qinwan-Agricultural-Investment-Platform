@@ -196,7 +196,7 @@ $user = $user->fetch();
         <a href="logout.php" class="nav-link nav-logout">خروج 🚪</a>
     </div>
     <div class="nav-logo" onclick="window.location.href='index.php'">
-        <img class="logo-img" src="logo.png" alt="قنوان"
+        <img class="logo-img" src="images/Logo.png" alt="قنوان"
              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"/>
         <div class="logo-fallback" style="display:none">ق</div>
         <div><span class="logo-name">قنوان</span></div>
